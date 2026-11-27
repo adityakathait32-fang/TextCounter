@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Online Text Counter – Word, Character &amp; Sentence Tool</title>
+    <meta
+      name="description"
+      content="Free online text counter to count words, characters, sentences, and paragraphs instantly. Analyse word frequency, reading time, and export TXT files."
+    />
+    <meta
+      name="keywords"
+      content="Free Online Text Counter, Word Counter Online, Character Counter, Sentence Counter, Paragraph Counter, Online Word Count Tool"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Text Counter" />
+    <meta property="og:title" content="Free Online Text Counter – Word, Character &amp; Sentence Tool" />
+    <meta
+      property="og:description"
+      content="Count words, characters, sentences, and paragraphs instantly. Analyse word frequency, reading time, and highlight terms right in your browser."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Online Text Counter – Word, Character &amp; Sentence Tool" />
+    <meta
+      name="twitter:description"
+      content="Count words, characters, sentences, and paragraphs instantly with our free online word count tool."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Text Counter",
+            "applicationCategory": "UtilityApplication",
+            "operatingSystem": "All",
+            "description": "Free online text counter to count words, characters, sentences, and paragraphs instantly with reading time calculation, word frequency analysis, and TXT import/export.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does the Free Online Text Counter calculate word count?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Our word counter online splits your text into words by identifying whitespace boundaries and punctuation separators, ignoring stray symbols and extra spaces so contractions and hyphenated terms are counted reliably."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between characters with spaces and characters without spaces?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Total characters counts every letter, number, punctuation mark, space, and line break. Characters without spaces excludes all spaces, tabs, and newline breaks, which is helpful for academic submissions or translation billing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are sentences and paragraphs counted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sentences are detected at terminal punctuation marks such as periods, exclamation points, and question marks while accounting for decimals and common abbreviations. Paragraphs are counted by identifying non-empty text blocks separated by line breaks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is estimated reading time calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Reading time divides your total word count by your chosen reading speed in words per minute (WPM). The default speed is 200 WPM for average silent reading, and you can adjust it from 100 to 400 WPM."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my text stored on any server when using this online word count tool?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. All word counting, character analysis, file uploads, and TXT downloads run 100% locally inside your web browser. Nothing you type or paste is ever sent to or stored on an external server."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

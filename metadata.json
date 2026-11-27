@@ -1,0 +1,6 @@
+{
+  "name": "Text Counter",
+  "description": "Free online text counter to count words, characters, sentences, and paragraphs instantly with reading time and word frequency analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
